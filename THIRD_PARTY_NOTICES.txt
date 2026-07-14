@@ -1,0 +1,35 @@
+OpenSS Third-Party Notices and Licenses
+
+This file contains licensing notices and copyrights for third-party packages, libraries, or sidecar dependencies bundled with or consumed by OpenSS.
+
+========================================================================
+1. Tauri Framework (and official plugins)
+========================================================================
+Licensed under the Apache License, Version 2.0 OR the MIT License.
+Copyright (c) 2017 - present Tauri Apps Authors
+
+========================================================================
+2. FastAPI (Python Sidecar Engine Framework)
+========================================================================
+Licensed under the MIT License.
+Copyright (c) 2018 Sebastián Ramírez
+
+========================================================================
+3. PyInstaller (Sidecar Packager)
+========================================================================
+Licensed under the GPLv2 License with a special exception permitting
+packaging of proprietary code.
+Copyright (c) 2005 - present PyInstaller Development Team
+
+========================================================================
+4. Lucide React (Icons)
+========================================================================
+Licensed under the ISC License.
+Copyright (c) 2020 - present Lucide Contributors
+
+========================================================================
+5. Other Permissive Python & Rust dependencies
+========================================================================
+Various packages used by the sidecar engine and desktop client are licensed
+under standard open-source licenses (MIT, BSD, Apache-2.0, ISC, etc.) as
+declared in their respective distribution metadata.
